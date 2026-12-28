@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SharedPlatform.Identity.Api/SharedPlatform.Identity.Api.csproj" />
+    <Project Path="src/SharedPlatform.Identity.Application/SharedPlatform.Identity.Application.csproj" />
+    <Project Path="src/SharedPlatform.Identity.Domain/SharedPlatform.Identity.Domain.csproj" />
+    <Project Path="src/SharedPlatform.Identity.Infrastructure/SharedPlatform.Identity.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SharedPlatform.Identity.ArchitectureTests/SharedPlatform.Identity.ArchitectureTests.csproj" />
+    <Project Path="tests/SharedPlatform.Identity.IntegrationTests/SharedPlatform.Identity.IntegrationTests.csproj" />
+    <Project Path="tests/SharedPlatform.Identity.UnitTests/SharedPlatform.Identity.UnitTests.csproj" />
+  </Folder>
+</Solution>
