@@ -1,0 +1,46 @@
+﻿# .NET
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pfx
+*.p12
+*.key
+
+# Docker
+**/docker-data/
+**/postgres-data/
+**/redis-data/
+**/rabbitmq-data/
+**/minio-data/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js
+node_modules/
+.next/
+dist/
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
